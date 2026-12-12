@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @zackng96
 
-- 👀 I'm an incoming PhD student at NUS focusing on computational geomechanics in the CEE Department.
+- 👀 I'm a PhD student at NUS focusing on computational geomechanics in the CEE Department.
 
 - 📫 You can reach me via [LinkedIn](https://www.linkedin.com/in/ng-zicong/)
 
